@@ -7,10 +7,19 @@ Explore global geothermal electricity capacity data in a structured, research-fr
 
 **Preview Formats: Excel (.xlsx) | CSV (.csv) | JSON (.json)**
 
-**Dataset Status: Commercial distribution subject to confirmation of applicable IRENA/IRENASTAT permissions.**
+> 🎉 **SPECIAL PROMOTIONAL OFFER — GET 10% OFF!**
+>
+> Explore our **Geothermal Electricity Capacity Dataset – 2026**, featuring **11,648 records across 224 countries and areas, covering 2000–2025**.
+>
+> **🎟️ Use discount code: `GEOTHERMAL10`**
+>
+> 🛒 [**GET 10% OFF — VIEW THE FULL DATASET**](https://italtitudes.gumroad.com/l/cncut/GEOTHERMAL10)
+>
+> *Limited-time promotional offer. Apply the discount through the link above.*
+>
+> *Commercial distribution is subject to confirmation of applicable source permissions. IT Altitudes Inc. is not affiliated with or endorsed by IRENA.*
 
-[View Dataset Information on Gumroad](https://italtitudes.gumroad.com/l/cncut)
-
+Limited-time promotional offer. Apply the discount through the link above.
 ---
 
 ## Why Choose This Dataset?
@@ -275,8 +284,6 @@ These certificates document IT Altitudes Inc.'s internal assessments and are not
 This Geothermal Energy Dataset has been independently cleaned, validated, and documented by IT Altitudes Inc., using publicly accessible data from IRENA/IRENASTAT.
 
 IT Altitudes Inc. is not affiliated with or endorsed by IRENA, and all original source rights remain with their respective owners.
-
-**Important:** Commercial redistribution remains subject to applicable IRENA/IRENASTAT source permissions. This disclaimer does not grant redistribution rights or replace any required authorization from IRENA.
 
 This is a historical reference dataset. Some capacity measurements are unavailable in the original source and are retained as blanks.
 
