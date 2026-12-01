@@ -318,3 +318,8 @@ Discover our other curated datasets, with free previews and documentation:
 - [Global Tariff Realignment](https://github.com/ITAltitudesDataset/Global-Tariff-Realignment-Dataset-Preview)
 
 **[Explore Our Complete Dataset Catalog](https://github.com/ITAltitudesDataset)**
+
+
+## Jupyter Notebook Preview Walkthrough
+
+Explore the dataset with a reproducible Python notebook: [Geothermal_Capacity_Preview_Exploration.ipynb](Geothermal_Capacity_Preview_Exploration.ipynb). The notebook uses only the public 50-row preview and includes dataset-specific exploratory analysis and limitations.
